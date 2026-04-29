@@ -1,0 +1,9 @@
+group,metric,reference_value,simulation_value,absolute_error,relative_error_pct,unit,context,source
+entry_interface,altitude_km,121.8616,121.92,0.0584,0.0479232,km,Apollo 11 entry trajectory parameters / Entry interface,"A11_MissionReport.pdf Table 7-VII, Entry trajectory parameters"
+entry_interface,velocity_m_s,11032.053,11032.236,0.183,0.0016588,m/s,Apollo 11 entry trajectory parameters / Entry interface,"A11_MissionReport.pdf Table 7-VII, Entry trajectory parameters"
+entry_interface,gamma_deg,-6.48,-6.488,-0.008,0.123457,deg,Apollo 11 entry trajectory parameters / Entry interface,"A11_MissionReport.pdf Table 7-VII, Entry trajectory parameters"
+operational_summary,velocity_relative_m_s,10675.315,11032.236,356.921,3.34342,m/s,Operational lunar mission entry summary / Operational lunar mission entry,"19740007423.pdf Table III, Summary of entry conditions for operational lunar missions"
+operational_summary,L_over_D,0.3,0.3,7.48454076e-11,2.49485e-08,-,Operational lunar mission entry summary / Operational lunar mission entry,"19740007423.pdf Table III, Summary of entry conditions for operational lunar missions"
+operational_summary,reference_heating_rate_W_m2,3247966.6,616698.379,-2631268.22,-81.0128,W/m^2,Operational lunar mission entry summary / Operational lunar mission entry,"19740007423.pdf Table III, Summary of entry conditions for operational lunar missions"
+operational_summary,range_km,2772.444,11485.0736,8712.62963,314.258,km,Operational lunar mission entry summary / Operational lunar mission entry,"19740007423.pdf Table III, Summary of entry conditions for operational lunar missions"
+operational_summary,entry_time_s,929,1855.65,926.65,99.747,s,Operational lunar mission entry summary / Operational lunar mission entry,"19740007423.pdf Table III, Summary of entry conditions for operational lunar missions"
